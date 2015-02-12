@@ -20,7 +20,7 @@
 
 !checkcrumbs: Posts the username specified's crumbs. Mod only. No aliases.
 
-!crumbs: Checks your crumbs. Can be used by mods to add / subtract crumbs from a certain person. No aliases.
+!crumbs: Checks your crumbs. Can be used by the streamer to add / subtract crumbs from a certain person. No aliases.
 
 -------------------------
 # Interactive Commands:
